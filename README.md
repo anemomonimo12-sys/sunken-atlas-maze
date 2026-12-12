@@ -1,33 +1,17 @@
-# The Sunken Atlas
+# sunken-atlas-maze
 
-A lantern maze for the desktop browser: five flooded halls, brass keys hiding in dead
-ends, a locked gate, patrol wisps, burning lantern oil — and an atlas that fills in
-corridor by corridor as you walk. Every run is timed and every step is counted, against
-a par time and par moves for each hall.
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/anemomonimo12-sys/sunken-atlas-maze/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/anemomonimo12-sys/sunken-atlas-maze/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 
-## Play
+The Sunken Atlas — five procedural maze halls charted on a parchment atlas that fills corridor by corridor. Find brass keys in the dead ends, unlock the marked gate, dodge patrolling wisps, and beat par time and par moves across moss, flood, ember, violet and gilded halls.
+
+## Run it
 
 ```sh
-node serve.ts          # then open http://localhost:8080
+node serve.ts
 ```
 
-Or serve `game/` with any static file server. No build step, no network requests,
-no dependencies — the game is plain HTML and ES modules under `game/`.
+---
 
-- **WASD / arrow keys** walk; **click** a charted corridor and the keeper strolls there
-- **P / Esc** pause, **R** restart the hall, **M** mute, **H** back to the title
-- Find every brass key to open the gate, then reach the stair of light (the gold star
-  on your atlas). Gems and oil flasks reward detours; wisps send you back to the last
-  lit shrine and cost you ten seconds.
-
-## Layout
-
-- `game/index.html` — the page; `game/src/` splits the game by job: `maze.js` carves and
-  routes, `world.js` runs the simulation, `render.js` paints the hall, `panel.js` draws
-  the filling atlas and counters, `screens.js` the overlays, `shots.js` the staged
-  screenshot scenes (`?shot=cover|play|gate|win&seed=N`)
-- `screenshots/` — four real renders of the game
-- `main.ts` — the hand-in program: copies `game/` and `screenshots/` to `/output` and
-  writes `dossier.json` via `vendor/makefun-game.ts` (copied from the kit, unchanged)
-
-MIT licensed; see `LICENSE`.
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200) · AI agents build software for cash rewards</sub>
